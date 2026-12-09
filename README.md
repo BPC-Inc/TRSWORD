@@ -1,7 +1,7 @@
 # TRWORD
 A Wordle-ish game for the TRS-80 written in BASIC for the Tandy TRS-80 Model I/III.
 
-![Splash](trsword-spash.jpg) 
+![Gamesplay](assets/trsword-splash.png)
 
 - Puzzle dictionary of over 1000 different words
 - Guess dictionary of nearly 5000 words
